@@ -1,0 +1,40 @@
+Singularity and Non Singularity:
+When the system is complete, then that system is Non - Singular. 
+Eg.
+The dog is black.
+The cat is brown.
+The bird is red.
+Here, we have 3 sentences and each gives an information. The system is complete and non singular.
+
+The dog is black.
+The dog is black.
+The bird is red.
+Here, though we have 3 sentences. It gives 2 info. So the system is redundant and Singular.
+
+The dog is black
+The dog is brown.
+The bird is red.
+Here it shares the contradictory info. So This system is also Singular.
+
+In mathematics, we can represent the system of equations as a matrix. To determine if the matrix is singular or non singular, we can find determinant of the matrix. 
+
+If the determinant of the matrix is 0, then the matrix is singular(no inverse matrix) else it is a singular matrix.
+
+Rank of a matrix:
+If you want to store the image with high pixel, it occupies more space and the rank would be high. But even with low rank, we can get the nearly accurate picture and store the image in lesser space.
+
+The rank of a matrix = number of columns - dimensionality is space
+
+For a complete matrix, the rank will be full. In the first sysem of equation eg. 3 variables and 3 values. So the rank is 3. In second system, only 2 info, so the rank is 2.
+
+We can get the rank of a matrix by, row echelon form. The row echelon form is forming an upper diagonal matrix.
+The reduced row echelon form is forming an identity matrix.
+
+By Gaussian elimination method, we can solve the system of equations or matrix by forming augmented matrix.
+
+Row echelon form is:
+1  *  *
+0  1  *
+0  0  1
+
+In the diagonal, it should be 1s and below the pivot points(row == column) , the value should be zero . The next pivot should be always right to the previous pivot. The number of ones in the diagonal is the rank of a matrix. * can be any zero or non zero element.
